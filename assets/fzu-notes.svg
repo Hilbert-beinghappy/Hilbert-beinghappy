@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 22 22" shape-rendering="crispEdges">
+  <title>FZU Notes</title>
+  <path fill="#3b253b" d="M4 1h14v1h1v1h1v16h-1v1H5v-1H3V2h1z"/>
+  <path fill="#bc634f" d="M5 3h13v1h1v14h-1v1H5v-1H4V4h1z"/>
+  <path fill="#fff0c9" d="M5 16h13v2H5z"/>
+  <path fill="#3b253b" d="M4 14h15v2H4z M12 16h5v5h-2v-1h-1v1h-2z"/>
+  <path fill="#f85e72" d="M13 16h3v4h-1v-1h-1v1h-1z"/>
+  <path fill="#ffa553" d="M4 2h14v1h1v11h-1v1H4z"/>
+  <path fill="#ffda7d" d="M5 2h12v1h1v11H5z"/>
+  <path fill="#fff1b4" d="M6 2h11v1H6z M6 3h1v11H6z"/>
+  <path fill="#3b253b" d="M2 4h4v3H2z M2 9h4v3H2z"/>
+  <path fill="#a5b7f4" d="M2 5h3v1H2z M2 10h3v1H2z"/>
+  <path fill="#77404d" d="M9 6h7v1h-2v4h1v1h-2V7h-2v4h-1v1H9v-1h1V7H9v1H8V7h1z"/>
+</svg>

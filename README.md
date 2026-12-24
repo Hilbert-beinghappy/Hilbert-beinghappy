@@ -1,25 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/paper-edge-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/paper-edge-light.svg">
-  <img alt="" src="./assets/paper-edge-light.svg">
-</picture>
+![Kessoku Band walking past the Hilbert record shop in Shimokitazawa at sunset.](./assets/shimokitazawa.webp)
 
-**[SeekTTY](https://github.com/Hilbert-beinghappy/seektty)** — Keyboard-first terminal interface for DeepSeek Harness.
+<p align="center">I build tools for AI agents and study&nbsp;math.</p>
 
-**[Clarify](https://github.com/Hilbert-beinghappy/dsh-plugin-clarify)** — Review-first clarification, off transcript and never auto-sent.
+## <img src="./assets/setlist.svg" alt="SETLIST" width="146">
 
-**[Auxiliary Runtime](https://github.com/Hilbert-beinghappy/dsh-plugin-auxiliary-runtime)** — Cancellable auxiliary inference with isolated usage accounting.
+<a href="https://github.com/YuanYeYouTao/Yuki"><img src="./assets/yuki.svg" width="44" height="52" align="left" alt="Yuki"></a>
+<samp>01</samp> **[Yuki](https://github.com/YuanYeYouTao/Yuki)** <sub>Contributor</sub><br>
+A self-hosted AI agent that remembers you across apps.
 
-### Research
+<a href="https://github.com/Hilbert-beinghappy/seektty"><img src="./assets/seektty.svg" width="44" height="52" align="left" alt="SeekTTY"></a>
+<samp>02</samp> **[SeekTTY](https://github.com/Hilbert-beinghappy/seektty)**<br>
+A keyboard-first terminal for DeepSeek&nbsp;Harness.
 
-**[research-agent](https://github.com/Hilbert-beinghappy/research-agent)** — Local-first research agent built on Pi.
-
-**[lean-descriptive-set-theory](https://github.com/Hilbert-beinghappy/lean-descriptive-set-theory)** — Lean 4 and mathlib formalization of descriptive set theory.
-
-### Notes & upstream
-
-**[note-in-fzu](https://github.com/Hilbert-beinghappy/note-in-fzu)** — Undergraduate course notes from Fuzhou University.
-
-**[Yuki-QQbot](https://github.com/YuanYeYouTao/Yuki-QQbot)** — Upstream contributor.
-
-<sub>GitHub issues and pull requests are the best way to reach me.</sub>
+<a href="https://github.com/Hilbert-beinghappy/note-in-fzu"><img src="./assets/fzu-notes.svg" width="44" height="52" align="left" alt="FZU Notes"></a>
+<samp>03</samp> **[FZU Notes](https://github.com/Hilbert-beinghappy/note-in-fzu)**<br>
+My math notes and study tips from Fuzhou&nbsp;University.
