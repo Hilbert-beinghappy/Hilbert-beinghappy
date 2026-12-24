@@ -1,17 +1,24 @@
-![Kessoku Band walking past the Hilbert record shop in Shimokitazawa at sunset.](./assets/shimokitazawa.webp)
-
-<p align="center">I build tools for AI agents and study&nbsp;math.</p>
-
-## <img src="./assets/setlist.svg" alt="SETLIST" width="146">
-
-<a href="https://github.com/YuanYeYouTao/Yuki"><img src="./assets/yuki.svg" width="44" height="52" align="left" alt="Yuki"></a>
-<samp>01</samp> **[Yuki](https://github.com/YuanYeYouTao/Yuki)** <sub>Contributor</sub><br>
-A self-hosted AI agent that remembers you across apps.
-
-<a href="https://github.com/Hilbert-beinghappy/seektty"><img src="./assets/seektty.svg" width="44" height="52" align="left" alt="SeekTTY"></a>
-<samp>02</samp> **[SeekTTY](https://github.com/Hilbert-beinghappy/seektty)**<br>
-A keyboard-first terminal for DeepSeek&nbsp;Harness.
-
-<a href="https://github.com/Hilbert-beinghappy/note-in-fzu"><img src="./assets/fzu-notes.svg" width="44" height="52" align="left" alt="FZU Notes"></a>
-<samp>03</samp> **[FZU Notes](https://github.com/Hilbert-beinghappy/note-in-fzu)**<br>
-My math notes and study tips from Fuzhou&nbsp;University.
+<!-- Keep the full-width images top-aligned in one block so the stage has no gaps. -->
+<div>
+  <img align="top" width="100%" src="./assets/shimokitazawa.webp" alt="Kessoku Band walking past the Hilbert record shop in Shimokitazawa at sunset.">
+  <picture>
+    <source media="(max-width: 960px)" srcset="./assets/live-house/intro-mobile.webp">
+    <img align="top" width="100%" src="./assets/live-house/intro.webp" alt="I build tools for AI agents and study math. SETLIST">
+  </picture>
+  <a href="https://github.com/YuanYeYouTao/Yuki"><picture>
+    <source media="(max-width: 960px)" srcset="./assets/live-house/yuki-mobile.webp">
+    <img align="top" width="100%" src="./assets/live-house/yuki.webp" alt="01 Yuki · Contributor — A self-hosted AI agent that remembers you across apps.">
+  </picture></a>
+  <a href="https://github.com/Hilbert-beinghappy/seektty"><picture>
+    <source media="(max-width: 960px)" srcset="./assets/live-house/seektty-mobile.webp">
+    <img align="top" width="100%" src="./assets/live-house/seektty.webp" alt="02 SeekTTY — A keyboard-first terminal for DeepSeek Harness.">
+  </picture></a>
+  <a href="https://github.com/Hilbert-beinghappy/note-in-fzu"><picture>
+    <source media="(max-width: 960px)" srcset="./assets/live-house/fzu-notes-mobile.webp">
+    <img align="top" width="100%" src="./assets/live-house/fzu-notes.webp" alt="03 FZU Notes — My math notes and study tips from Fuzhou University.">
+  </picture></a>
+  <picture>
+    <source media="(max-width: 960px)" srcset="./assets/live-house/stage-mobile.webp">
+    <img align="top" width="100%" src="./assets/live-house/stage.webp" alt="">
+  </picture>
+</div>
